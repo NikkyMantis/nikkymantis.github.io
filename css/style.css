@@ -462,3 +462,11 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green); outline-o
 /* Give the About section room before the featured Ouroboros panel. */
 .about { padding-top: 4.75rem; padding-bottom: 5.5rem; }
 @media (max-width: 768px) { .about { padding-top: 3.5rem; padding-bottom: 4.5rem; } }
+
+/* Project Ouroboros story: clear reading rhythm within the detail card. */
+.ouroboros-feature .feature-inner p:not(.eyebrow):not(.feature-meta) { margin-bottom: 1rem; }
+.ouroboros-detail h3 { color: var(--cyan); font-size: 1.12rem; margin: 2rem 0 .55rem; }
+.ouroboros-detail h3:first-of-type { margin-top: 1.4rem; }
+.ouroboros-detail p { line-height: 1.75; }
+.ouroboros-detail p + p { margin-top: 1rem; }
+.ouroboros-detail .project-note { border-top: 1px solid var(--edge); padding-top: 1.15rem; margin-top: 2rem !important; }
