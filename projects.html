@@ -48,13 +48,25 @@
                 Each project focuses on practical problem-solving, system design, and real-world use cases.
             </p>
 
-            <div class="project-summary" id="ouroboros">
-                <p class="eyebrow">SELF-HOSTED PLATFORM / IN DEVELOPMENT</p>
+            <article class="project-summary ouroboros-detail" id="ouroboros">
+                <p class="eyebrow">LONG-TERM PLATFORM / ACTIVE DEVELOPMENT</p>
                 <h2>Project Ouroboros</h2>
-                <p class="project-meta">Python · Flask · SQLite · Linux</p>
-                <p>A modular personal platform designed to grow alongside my home lab. Its current Core runs on an Ubuntu server and includes live system metrics, historical charts, scheduled data collection, and a service status dashboard. I am developing the control panel and service features in stages.</p>
-                <p class="project-note">The source repository is private while the platform is in development.</p>
-            </div>
+                <p class="project-meta">Python · Flask · SQLite · Linux · Docker</p>
+
+                <h3>Why I’m building it</h3>
+                <p>My projects, collections, home lab, and notes have lived in separate tools. I wanted a place where they could be organized and connected without giving up the usefulness of the individual parts. Ouroboros is my way to build that place while learning how real software and infrastructure fit together.</p>
+                <p>The name reflects the idea of continuous renewal. I expect the platform to change as I learn, replace pieces, and discover new needs. It is a personal, self-hosted project I intend to keep developing for years, rather than a product with a fixed finish line.</p>
+
+                <h3>What exists today</h3>
+                <p>Ouroboros-Core runs on my Ubuntu server. Its Flask control panel shows live and historical system metrics, disk health, service state and inspection, and container visibility. A scheduled collector stores metric history in SQLite. NGINX fronts the application; native services and Docker applications coexist, with Home Assistant as the first persistent containerized application.</p>
+                <p>Ouroboros-Aquatics is an early independent subsystem for aquarium monitoring. Its simulation, measurement validation, and local storage are working; physical sensors and communication with the wider platform are still in development.</p>
+
+                <h3>Where it goes next</h3>
+                <p>I’m refining the control panel into a clearer infrastructure console, then working on local naming and routing, dependable backups and recovery, and a repeatable way to deploy applications. Over time, the Core will be the shared foundation for modules such as collections, devices, media, aquarium data, and other ideas that emerge.</p>
+                <p>Each module should be useful on its own, own its data, and connect through clear interfaces. That gives me room to experiment without turning the whole project into one fragile application.</p>
+
+                <p class="project-note">Ongoing work. The source repository is private while the platform is in development; future capabilities above are plans, not finished features.</p>
+            </article>
 
             <!-- PROJECT 1 -->
             <div class="project-summary" id="mtg-tracker">
